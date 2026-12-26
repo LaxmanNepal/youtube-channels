@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T06:53:41.046642+00:00",
+  "timestamp": "2026-12-26T06:33:27.063064+00:00",
   "categories": {
     "usTech": [
       {
@@ -51,347 +51,48 @@
       "category": "usTech",
       "handle": "mkbhd",
       "name": "Marques Brownlee",
-      "subs": 21500000,
-      "views": 5981025034,
-      "videos": 1877,
-      "latestVideos": [
-        {
-          "id": "UuPoIBXOttw",
-          "title": "OnePlus 16 Review But I Respect Your Time",
-          "publishedAt": "2026-12-23T21:05:39Z",
-          "views": 2744973,
-          "likes": 50197,
-          "comments": 2309,
-          "thumbnail": "https://i.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=UuPoIBXOttw"
-        },
-        {
-          "id": "_9Jn2j6tcO0",
-          "title": "Santa IS Real",
-          "publishedAt": "2026-12-21T22:27:23Z",
-          "views": 1283338,
-          "likes": 48547,
-          "comments": 1829,
-          "thumbnail": "https://i.ytimg.com/vi/_9Jn2j6tcO0/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=_9Jn2j6tcO0"
-        },
-        {
-          "id": "565uU9YEP18",
-          "title": "I'm Sorry for Starting This",
-          "publishedAt": "2026-12-19T02:11:29Z",
-          "views": 6103641,
-          "likes": 118419,
-          "comments": 5868,
-          "thumbnail": "https://i.ytimg.com/vi/565uU9YEP18/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=565uU9YEP18"
-        },
-        {
-          "id": "FKPw0JcmFrE",
-          "title": "Smartphone Awards 2026!",
-          "publishedAt": "2026-12-16T22:47:30Z",
-          "views": 4940409,
-          "likes": 98284,
-          "comments": 15639,
-          "thumbnail": "https://i.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE"
-        },
-        {
-          "id": "E-LHnS-93Do",
-          "title": "10Gbps!",
-          "publishedAt": "2026-12-09T19:40:07Z",
-          "views": 2316202,
-          "likes": 78413,
-          "comments": 2014,
-          "thumbnail": "https://i.ytimg.com/vi/E-LHnS-93Do/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=E-LHnS-93Do"
-        },
-        {
-          "id": "m4sSThxGQL4",
-          "title": "Is Motorola... Back?",
-          "publishedAt": "2026-12-06T20:48:09Z",
-          "views": 9339352,
-          "likes": 108812,
-          "comments": 6749,
-          "thumbnail": "https://i.ytimg.com/vi/m4sSThxGQL4/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=m4sSThxGQL4"
-        },
-        {
-          "id": "0PFOp-3L1mE",
-          "title": "YouTube Recap 2026 #YouTubePartner",
-          "publishedAt": "2026-12-01T15:13:28Z",
-          "views": 742540,
-          "likes": 19351,
-          "comments": 595,
-          "thumbnail": "https://i.ytimg.com/vi/0PFOp-3L1mE/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=0PFOp-3L1mE"
-        },
-        {
-          "id": "ZvqYNSnsIDY",
-          "title": "Welcome to MKBHQ! The Ultimate Video Studio Tour",
-          "publishedAt": "2026-11-27T18:06:02Z",
-          "views": 5533396,
-          "likes": 125791,
-          "comments": 10641,
-          "thumbnail": "https://i.ytimg.com/vi/ZvqYNSnsIDY/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ZvqYNSnsIDY"
-        },
-        {
-          "id": "-Cd_JmKG1SM",
-          "title": "I've Been Keeping This A Secret",
-          "publishedAt": "2026-11-25T18:32:40Z",
-          "views": 4633390,
-          "likes": 106122,
-          "comments": 5388,
-          "thumbnail": "https://i.ytimg.com/vi/-Cd_JmKG1SM/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=-Cd_JmKG1SM"
-        },
-        {
-          "id": "cc5C8hRblBY",
-          "title": "I'm Starting Over",
-          "publishedAt": "2026-11-23T21:10:51Z",
-          "views": 6435463,
-          "likes": 142048,
-          "comments": 4609,
-          "thumbnail": "https://i.ytimg.com/vi/cc5C8hRblBY/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=cc5C8hRblBY"
-        }
-      ]
+      "latestVideos": [],
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "category": "usTech",
       "handle": "Mrwhosetheboss",
       "name": "Mrwhosetheboss",
-      "subs": 23200000,
-      "views": 9569335507,
-      "videos": 1954,
-      "latestVideos": [
-        {
-          "id": "7OFVKTmT1pI",
-          "title": "Foldable Phones Should Have Failed. Why Didn’t They?",
-          "publishedAt": "2026-12-23T11:13:38Z",
-          "views": 2197381,
-          "likes": 38832,
-          "comments": 2738,
-          "thumbnail": "https://i.ytimg.com/vi/7OFVKTmT1pI/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=7OFVKTmT1pI"
-        },
-        {
-          "id": "QGIY1frbVik",
-          "title": "Why the Internet is Dying.",
-          "publishedAt": "2026-12-10T11:22:37Z",
-          "views": 11102933,
-          "likes": 214166,
-          "comments": 19027,
-          "thumbnail": "https://i.ytimg.com/vi/QGIY1frbVik/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=QGIY1frbVik"
-        },
-        {
-          "id": "gz1WB2BJuXQ",
-          "title": "Is Your Phone SPYING On You?",
-          "publishedAt": "2026-12-09T11:26:51Z",
-          "views": 1529992,
-          "likes": 83165,
-          "comments": 1725,
-          "thumbnail": "https://i.ytimg.com/vi/gz1WB2BJuXQ/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=gz1WB2BJuXQ"
-        },
-        {
-          "id": "qzK2hSTWCZU",
-          "title": "The BEST Phone of 2026.",
-          "publishedAt": "2026-12-04T11:12:01Z",
-          "views": 4843425,
-          "likes": 82787,
-          "comments": 9868,
-          "thumbnail": "https://i.ytimg.com/vi/qzK2hSTWCZU/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=qzK2hSTWCZU"
-        },
-        {
-          "id": "KfLqv_aqybY",
-          "title": "How many times I've been asked for a free phone.",
-          "publishedAt": "2026-11-26T12:53:54Z",
-          "views": 7385562,
-          "likes": 311710,
-          "comments": 44460,
-          "thumbnail": "https://i.ytimg.com/vi/KfLqv_aqybY/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=KfLqv_aqybY"
-        },
-        {
-          "id": "SyLzrF7LeUY",
-          "title": "The iPhone Duo’s Bizarre Comeback",
-          "publishedAt": "2026-11-25T12:42:25Z",
-          "views": 7099990,
-          "likes": 79279,
-          "comments": 5714,
-          "thumbnail": "https://i.ytimg.com/vi/SyLzrF7LeUY/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=SyLzrF7LeUY"
-        },
-        {
-          "id": "XVH84RKzuOw",
-          "title": "Airpods got DESTROYED",
-          "publishedAt": "2026-11-20T13:40:52Z",
-          "views": 3754582,
-          "likes": 122674,
-          "comments": 934,
-          "thumbnail": "https://i.ytimg.com/vi/XVH84RKzuOw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=XVH84RKzuOw"
-        },
-        {
-          "id": "NrF4mkTmuTU",
-          "title": "Why GTA 6 is a Bigger Deal Than You Think",
-          "publishedAt": "2026-11-19T01:47:12Z",
-          "views": 15121308,
-          "likes": 154797,
-          "comments": 6252,
-          "thumbnail": "https://i.ytimg.com/vi/NrF4mkTmuTU/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=NrF4mkTmuTU"
-        },
-        {
-          "id": "awjlMCCdqXw",
-          "title": "The Dark Side of China’s Perfect Cars",
-          "publishedAt": "2026-11-17T11:43:40Z",
-          "views": 26730928,
-          "likes": 259581,
-          "comments": 22156,
-          "thumbnail": "https://i.ytimg.com/vi/awjlMCCdqXw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=awjlMCCdqXw"
-        },
-        {
-          "id": "HVLUtJWlcJY",
-          "title": "I Tested 42 Years of Phones. Everyone Was Wrong.",
-          "publishedAt": "2026-11-09T12:37:47Z",
-          "views": 11095322,
-          "likes": 134132,
-          "comments": 7668,
-          "thumbnail": "https://i.ytimg.com/vi/HVLUtJWlcJY/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=HVLUtJWlcJY"
-        }
-      ]
+      "latestVideos": [],
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "category": "usTech",
       "handle": "LinusTechTips",
       "name": "Linus Tech Tips",
-      "subs": 17000000,
-      "views": 10151142993,
-      "videos": 8059,
-      "latestVideos": [
-        {
-          "id": "Teld-6wky0I",
-          "title": "Each Robot Gets Crazier",
-          "publishedAt": "2026-12-23T17:01:26Z",
-          "views": 470418,
-          "likes": 8755,
-          "comments": 594,
-          "thumbnail": "https://i.ytimg.com/vi/Teld-6wky0I/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Teld-6wky0I"
-        },
-        {
-          "id": "Vp3NE0XldBk",
-          "title": "This Cooler is Impossible",
-          "publishedAt": "2026-12-22T17:06:33Z",
-          "views": 1128770,
-          "likes": 15479,
-          "comments": 530,
-          "thumbnail": "https://i.ytimg.com/vi/Vp3NE0XldBk/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Vp3NE0XldBk"
-        },
-        {
-          "id": "Jhg45kqunuE",
-          "title": "Microsoft Broke PC Backup So They Could Sell you the Solution",
-          "publishedAt": "2026-12-21T17:14:35Z",
-          "views": 862872,
-          "likes": 13779,
-          "comments": 1225,
-          "thumbnail": "https://i.ytimg.com/vi/Jhg45kqunuE/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Jhg45kqunuE"
-        },
-        {
-          "id": "EfQBoVmV-Xw",
-          "title": "Every Other Laptop is WEAK",
-          "publishedAt": "2026-12-19T17:02:56Z",
-          "views": 1400624,
-          "likes": 28384,
-          "comments": 1422,
-          "thumbnail": "https://i.ytimg.com/vi/EfQBoVmV-Xw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=EfQBoVmV-Xw"
-        },
-        {
-          "id": "8aDW-BJerdg",
-          "title": "Ai has gone too far this time…",
-          "publishedAt": "2026-12-17T23:36:22Z",
-          "views": 1206692,
-          "likes": 12603,
-          "comments": 147,
-          "thumbnail": "https://i.ytimg.com/vi/8aDW-BJerdg/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=8aDW-BJerdg"
-        },
-        {
-          "id": "DV5aTW8ExF4",
-          "title": "The Most Anticipated Upgrade of ALL Time - AMD $5000 Ultimate Tech Upgrade",
-          "publishedAt": "2026-12-17T18:06:51Z",
-          "views": 2070000,
-          "likes": 35462,
-          "comments": 1138,
-          "thumbnail": "https://i.ytimg.com/vi/DV5aTW8ExF4/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=DV5aTW8ExF4"
-        },
-        {
-          "id": "b-MVZQAdhwE",
-          "title": "Look at Me. I Am The ISP Now",
-          "publishedAt": "2026-12-15T17:40:01Z",
-          "views": 2882365,
-          "likes": 39898,
-          "comments": 1677,
-          "thumbnail": "https://i.ytimg.com/vi/b-MVZQAdhwE/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=b-MVZQAdhwE"
-        },
-        {
-          "id": "ERxntvNp4Kc",
-          "title": "I Cancelled Every Cloud Subscription",
-          "publishedAt": "2026-12-14T18:49:22Z",
-          "views": 1312146,
-          "likes": 20597,
-          "comments": 1251,
-          "thumbnail": "https://i.ytimg.com/vi/ERxntvNp4Kc/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ERxntvNp4Kc"
-        },
-        {
-          "id": "2Dnj9Dw-lX0",
-          "title": "Costco Knows Something I Don't",
-          "publishedAt": "2026-12-13T17:00:15Z",
-          "views": 3052133,
-          "likes": 29717,
-          "comments": 1633,
-          "thumbnail": "https://i.ytimg.com/vi/2Dnj9Dw-lX0/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=2Dnj9Dw-lX0"
-        },
-        {
-          "id": "LE1G-j-CUIw",
-          "title": "I’ve Seen the Future and the Future is GOOD",
-          "publishedAt": "2026-12-12T17:38:15Z",
-          "views": 1083925,
-          "likes": 15942,
-          "comments": 1048,
-          "thumbnail": "https://i.ytimg.com/vi/LE1G-j-CUIw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=LE1G-j-CUIw"
-        }
-      ]
+      "latestVideos": [],
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "category": "usTech",
       "handle": "TechLinked",
       "name": "TechLinked",
       "subs": 1980000,
-      "views": 699586775,
-      "videos": 1423,
+      "views": 699680237,
+      "videos": 1425,
       "latestVideos": [
+        {
+          "id": "TQv-VaBpuqk",
+          "title": "Every big tech story of 2026 but I don't respect your time | Christmas Special",
+          "publishedAt": "2026-12-26T00:09:41Z",
+          "views": 87440,
+          "likes": 3017,
+          "comments": 170,
+          "thumbnail": "https://i.ytimg.com/vi/TQv-VaBpuqk/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=TQv-VaBpuqk"
+        },
         {
           "id": "U0vZGrnEKIo",
           "title": "We all saw this coming",
           "publishedAt": "2026-12-24T02:08:20Z",
-          "views": 466810,
-          "likes": 15742,
-          "comments": 685,
+          "views": 530775,
+          "likes": 16852,
+          "comments": 727,
           "thumbnail": "https://i.ytimg.com/vi/U0vZGrnEKIo/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=U0vZGrnEKIo"
         },
@@ -399,9 +100,9 @@
           "id": "BO2xMRIo_CQ",
           "title": "The models are losing their minds",
           "publishedAt": "2026-12-22T00:08:29Z",
-          "views": 444029,
-          "likes": 11677,
-          "comments": 478,
+          "views": 450404,
+          "likes": 11780,
+          "comments": 479,
           "thumbnail": "https://i.ytimg.com/vi/BO2xMRIo_CQ/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=BO2xMRIo_CQ"
         },
@@ -409,9 +110,9 @@
           "id": "PijivuxggzU",
           "title": "Sign In or Die",
           "publishedAt": "2026-12-19T01:29:38Z",
-          "views": 449093,
-          "likes": 13796,
-          "comments": 836,
+          "views": 451088,
+          "likes": 13834,
+          "comments": 834,
           "thumbnail": "https://i.ytimg.com/vi/PijivuxggzU/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=PijivuxggzU"
         },
@@ -419,8 +120,8 @@
           "id": "zJ9SMUfj66A",
           "title": "Are we blocking chips or not?",
           "publishedAt": "2026-12-17T01:11:19Z",
-          "views": 284884,
-          "likes": 9054,
+          "views": 285470,
+          "likes": 9071,
           "comments": 573,
           "thumbnail": "https://i.ytimg.com/vi/zJ9SMUfj66A/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=zJ9SMUfj66A"
@@ -429,8 +130,8 @@
           "id": "0vRAsrBlWBM",
           "title": "Seagate said the quiet part out loud",
           "publishedAt": "2026-12-15T17:37:26Z",
-          "views": 70385,
-          "likes": 1495,
+          "views": 70534,
+          "likes": 1500,
           "comments": 91,
           "thumbnail": "https://i.ytimg.com/vi/0vRAsrBlWBM/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=0vRAsrBlWBM"
@@ -439,8 +140,8 @@
           "id": "wuY2I_Ll_iA",
           "title": "What's With All The Outages?",
           "publishedAt": "2026-12-15T01:19:49Z",
-          "views": 699584,
-          "likes": 17319,
+          "views": 700718,
+          "likes": 17332,
           "comments": 838,
           "thumbnail": "https://i.ytimg.com/vi/wuY2I_Ll_iA/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=wuY2I_Ll_iA"
@@ -449,8 +150,8 @@
           "id": "44AdpH-4teM",
           "title": "Even Local AI Isn’t Safe",
           "publishedAt": "2026-12-12T01:49:55Z",
-          "views": 669728,
-          "likes": 13513,
+          "views": 671374,
+          "likes": 13528,
           "comments": 870,
           "thumbnail": "https://i.ytimg.com/vi/44AdpH-4teM/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=44AdpH-4teM"
@@ -459,8 +160,8 @@
           "id": "yZygwKAOfyY",
           "title": "GTA 6 is coming to Samsung TVs before PC",
           "publishedAt": "2026-12-11T03:00:07Z",
-          "views": 25257,
-          "likes": 498,
+          "views": 25299,
+          "likes": 499,
           "comments": 20,
           "thumbnail": "https://i.ytimg.com/vi/yZygwKAOfyY/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=yZygwKAOfyY"
@@ -469,21 +170,11 @@
           "id": "zYWp-FsjeB0",
           "title": "Microsoft \"fixed\" Windows 11 sleep issues",
           "publishedAt": "2026-12-10T23:18:50Z",
-          "views": 21078,
-          "likes": 508,
+          "views": 21110,
+          "likes": 510,
           "comments": 26,
           "thumbnail": "https://i.ytimg.com/vi/zYWp-FsjeB0/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=zYWp-FsjeB0"
-        },
-        {
-          "id": "X8EyppEkYMM",
-          "title": "Nice One, Microsoft",
-          "publishedAt": "2026-12-10T01:13:15Z",
-          "views": 583528,
-          "likes": 13656,
-          "comments": 838,
-          "thumbnail": "https://i.ytimg.com/vi/X8EyppEkYMM/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=X8EyppEkYMM"
         }
       ]
     },
@@ -491,661 +182,43 @@
       "category": "usTech",
       "handle": "theunlockr",
       "name": "TheUnlockr",
-      "subs": 789000,
-      "views": 196019144,
-      "videos": 1589,
-      "latestVideos": [
-        {
-          "id": "sHUrqOxos-8",
-          "title": "Which TCL A1 Tablet Should You Buy? #shorts",
-          "publishedAt": "2026-12-07T17:03:46Z",
-          "views": 2391,
-          "likes": 20,
-          "comments": 1,
-          "thumbnail": "https://i.ytimg.com/vi/sHUrqOxos-8/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=sHUrqOxos-8"
-        },
-        {
-          "id": "jF0kyCC7_rQ",
-          "title": "Which of TCL's New Tablets Should You Get?",
-          "publishedAt": "2026-12-07T15:00:16Z",
-          "views": 75205,
-          "likes": 65,
-          "comments": 4,
-          "thumbnail": "https://i.ytimg.com/vi/jF0kyCC7_rQ/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=jF0kyCC7_rQ"
-        },
-        {
-          "id": "mXfRMS4pvVA",
-          "title": "Apple iPhone Duo Real-World Test",
-          "publishedAt": "2026-12-03T18:42:05Z",
-          "views": 37098,
-          "likes": 800,
-          "comments": 91,
-          "thumbnail": "https://i.ytimg.com/vi/mXfRMS4pvVA/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=mXfRMS4pvVA"
-        },
-        {
-          "id": "q5zfnYx5ygw",
-          "title": "A New Kind of TV in the Coffee Shop: TCL RM9L RGB-Mini LED #tclpartner",
-          "publishedAt": "2026-11-28T17:50:58Z",
-          "views": 3207,
-          "likes": 33,
-          "comments": 3,
-          "thumbnail": "https://i.ytimg.com/vi/q5zfnYx5ygw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=q5zfnYx5ygw"
-        },
-        {
-          "id": "Wgpwx11lVHw",
-          "title": "Photoshop That Copies How You Edit",
-          "publishedAt": "2026-11-21T17:03:37Z",
-          "views": 1004,
-          "likes": 16,
-          "comments": 1,
-          "thumbnail": "https://i.ytimg.com/vi/Wgpwx11lVHw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Wgpwx11lVHw"
-        },
-        {
-          "id": "cUbSMDZv9Iw",
-          "title": "WiFi 8 Isn't About Speed",
-          "publishedAt": "2026-11-20T20:02:09Z",
-          "views": 1820,
-          "likes": 37,
-          "comments": 3,
-          "thumbnail": "https://i.ytimg.com/vi/cUbSMDZv9Iw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=cUbSMDZv9Iw"
-        },
-        {
-          "id": "h5KXDxLrpIo",
-          "title": "This Brush Sees Your Photo in 3D",
-          "publishedAt": "2026-11-19T17:03:01Z",
-          "views": 436,
-          "likes": 14,
-          "comments": 1,
-          "thumbnail": "https://i.ytimg.com/vi/h5KXDxLrpIo/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=h5KXDxLrpIo"
-        },
-        {
-          "id": "gTMt5l0eScw",
-          "title": "Walk Inside a Single Photo",
-          "publishedAt": "2026-11-18T17:02:57Z",
-          "views": 480,
-          "likes": 18,
-          "comments": 1,
-          "thumbnail": "https://i.ytimg.com/vi/gTMt5l0eScw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=gTMt5l0eScw"
-        },
-        {
-          "id": "oe_9GXmYiYc",
-          "title": "Premiere Can Now Delete a Person From a Moving Shot",
-          "publishedAt": "2026-11-17T17:02:40Z",
-          "views": 732,
-          "likes": 21,
-          "comments": 3,
-          "thumbnail": "https://i.ytimg.com/vi/oe_9GXmYiYc/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=oe_9GXmYiYc"
-        },
-        {
-          "id": "4BnumG8Mvns",
-          "title": "What is WiFi 8? (& Why You Need It)",
-          "publishedAt": "2026-11-11T19:21:07Z",
-          "views": 61560,
-          "likes": 767,
-          "comments": 71,
-          "thumbnail": "https://i.ytimg.com/vi/4BnumG8Mvns/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=4BnumG8Mvns"
-        }
-      ]
+      "latestVideos": [],
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "category": "usTech",
       "handle": "UnboxTherapy",
       "name": "Unbox Therapy",
-      "subs": 25700000,
-      "views": 5295838849,
-      "videos": 2594,
-      "latestVideos": [
-        {
-          "id": "5um211saCjk",
-          "title": "How much can Meta Muse do?",
-          "publishedAt": "2026-12-17T19:17:41Z",
-          "views": 1317636,
-          "likes": 5777,
-          "comments": 54,
-          "thumbnail": "https://i.ytimg.com/vi/5um211saCjk/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=5um211saCjk"
-        },
-        {
-          "id": "rZKmI639usU",
-          "title": "These Headphones Cost WHAT?",
-          "publishedAt": "2026-12-15T20:27:07Z",
-          "views": 866982,
-          "likes": 30881,
-          "comments": 91,
-          "thumbnail": "https://i.ytimg.com/vi/rZKmI639usU/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=rZKmI639usU"
-        },
-        {
-          "id": "zjmjdE7r5So",
-          "title": "How Much Can Meta Muse Do?",
-          "publishedAt": "2026-12-14T17:14:13Z",
-          "views": 1082491,
-          "likes": 1040,
-          "comments": 104,
-          "thumbnail": "https://i.ytimg.com/vi/zjmjdE7r5So/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=zjmjdE7r5So"
-        },
-        {
-          "id": "Z-BeAh0yKWc",
-          "title": "Google Intelligent Eyewear Smart Glasses by Gentle Monster",
-          "publishedAt": "2026-12-13T22:05:43Z",
-          "views": 1038773,
-          "likes": 2112,
-          "comments": 150,
-          "thumbnail": "https://i.ytimg.com/vi/Z-BeAh0yKWc/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Z-BeAh0yKWc"
-        },
-        {
-          "id": "hOI72vkUiYc",
-          "title": "Have You Ever Seen a Camera Like This?",
-          "publishedAt": "2026-12-12T19:15:25Z",
-          "views": 1180367,
-          "likes": 5565,
-          "comments": 10,
-          "thumbnail": "https://i.ytimg.com/vi/hOI72vkUiYc/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=hOI72vkUiYc"
-        },
-        {
-          "id": "mS3zEufSUpA",
-          "title": "This is the iPhone Air 2",
-          "publishedAt": "2026-12-11T15:53:46Z",
-          "views": 838059,
-          "likes": 2315,
-          "comments": 271,
-          "thumbnail": "https://i.ytimg.com/vi/mS3zEufSUpA/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=mS3zEufSUpA"
-        },
-        {
-          "id": "nBMprZFwOYA",
-          "title": "This might be TRULY DELIGHTFUL",
-          "publishedAt": "2026-12-10T21:37:07Z",
-          "views": 119874,
-          "likes": 2928,
-          "comments": 66,
-          "thumbnail": "https://i.ytimg.com/vi/nBMprZFwOYA/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=nBMprZFwOYA"
-        },
-        {
-          "id": "HIdPR2XiuXc",
-          "title": "SONY sent something Special...",
-          "publishedAt": "2026-12-09T18:43:43Z",
-          "views": 113306,
-          "likes": 2119,
-          "comments": 103,
-          "thumbnail": "https://i.ytimg.com/vi/HIdPR2XiuXc/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=HIdPR2XiuXc"
-        },
-        {
-          "id": "PAdfmINSwp8",
-          "title": "The BRIGHTEST Laptop Screen I've Ever Seen...",
-          "publishedAt": "2026-12-08T22:59:05Z",
-          "views": 995577,
-          "likes": 2185,
-          "comments": 122,
-          "thumbnail": "https://i.ytimg.com/vi/PAdfmINSwp8/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=PAdfmINSwp8"
-        },
-        {
-          "id": "IBo2VwDEuYc",
-          "title": "Forged...",
-          "publishedAt": "2026-12-07T18:51:39Z",
-          "views": 1183063,
-          "likes": 2306,
-          "comments": 23,
-          "thumbnail": "https://i.ytimg.com/vi/IBo2VwDEuYc/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=IBo2VwDEuYc"
-        }
-      ]
+      "latestVideos": [],
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "category": "creatorBusiness",
       "handle": "DanMartell",
       "name": "Dan Martell",
-      "subs": 3210000,
-      "views": 440596856,
-      "videos": 3954,
-      "latestVideos": [
-        {
-          "id": "If9vil10SGk",
-          "title": "How to improve your life (this is what I tell my kids)",
-          "publishedAt": "2026-12-24T21:01:45Z",
-          "views": 6006,
-          "likes": 289,
-          "comments": 6,
-          "thumbnail": "https://i.ytimg.com/vi/If9vil10SGk/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=If9vil10SGk"
-        },
-        {
-          "id": "7eY8Myj5zQY",
-          "title": "AI Olympics",
-          "publishedAt": "2026-12-24T15:07:00Z",
-          "views": 25203,
-          "likes": 1143,
-          "comments": 286,
-          "thumbnail": "https://i.ytimg.com/vi/7eY8Myj5zQY/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=7eY8Myj5zQY"
-        },
-        {
-          "id": "hDirpLwyQIg",
-          "title": "Year End King's Club  💪 (free youth event in Kelowna)",
-          "publishedAt": "2026-12-24T01:01:55Z",
-          "views": 5149,
-          "likes": 130,
-          "comments": 5,
-          "thumbnail": "https://i.ytimg.com/vi/hDirpLwyQIg/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=hDirpLwyQIg"
-        },
-        {
-          "id": "ZWu9RV6U998",
-          "title": "$20 or a Mystery Box? (he sent us a video later)",
-          "publishedAt": "2026-12-23T21:02:42Z",
-          "views": 22631,
-          "likes": 709,
-          "comments": 10,
-          "thumbnail": "https://i.ytimg.com/vi/ZWu9RV6U998/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ZWu9RV6U998"
-        },
-        {
-          "id": "dfxrttlPIhA",
-          "title": "Good, Better, Best (AI EDITION)",
-          "publishedAt": "2026-12-23T15:04:13Z",
-          "views": 15933,
-          "likes": 786,
-          "comments": 63,
-          "thumbnail": "https://i.ytimg.com/vi/dfxrttlPIhA/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=dfxrttlPIhA"
-        },
-        {
-          "id": "N66luPetsOA",
-          "title": "I Built a 1-Person Content Engine with AI",
-          "publishedAt": "2026-12-23T15:03:02Z",
-          "views": 76289,
-          "likes": 1927,
-          "comments": 79,
-          "thumbnail": "https://i.ytimg.com/vi/N66luPetsOA/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=N66luPetsOA"
-        },
-        {
-          "id": "30sV3V1yKIQ",
-          "title": "3 gifts to make more money (people always forget #3)",
-          "publishedAt": "2026-12-22T21:04:13Z",
-          "views": 9021,
-          "likes": 382,
-          "comments": 6,
-          "thumbnail": "https://i.ytimg.com/vi/30sV3V1yKIQ/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=30sV3V1yKIQ"
-        },
-        {
-          "id": "eUrE6yH2Y0I",
-          "title": "NEVER say these words",
-          "publishedAt": "2026-12-21T21:00:52Z",
-          "views": 52656,
-          "likes": 1397,
-          "comments": 16,
-          "thumbnail": "https://i.ytimg.com/vi/eUrE6yH2Y0I/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=eUrE6yH2Y0I"
-        },
-        {
-          "id": "8nSkMnM3vv0",
-          "title": "AI vs Human (Is your job safe?)",
-          "publishedAt": "2026-12-21T15:04:41Z",
-          "views": 8451,
-          "likes": 235,
-          "comments": 22,
-          "thumbnail": "https://i.ytimg.com/vi/8nSkMnM3vv0/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=8nSkMnM3vv0"
-        },
-        {
-          "id": "YAwbmUYdJck",
-          "title": "AI DOs vs DON'Ts",
-          "publishedAt": "2026-12-20T21:00:51Z",
-          "views": 23357,
-          "likes": 791,
-          "comments": 17,
-          "thumbnail": "https://i.ytimg.com/vi/YAwbmUYdJck/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=YAwbmUYdJck"
-        }
-      ]
+      "latestVideos": [],
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "category": "creatorBusiness",
       "handle": "AlexHormozi",
       "name": "Alex Hormozi",
-      "subs": 4730000,
-      "views": 1204595880,
-      "videos": 6089,
-      "latestVideos": [
-        {
-          "id": "3_-sLIc_O2E",
-          "title": "The reason you’re struggling to make the hard call isn’t because the decision is hard but because",
-          "publishedAt": "2026-12-25T00:24:31Z",
-          "views": 3857,
-          "likes": 221,
-          "comments": 7,
-          "thumbnail": "https://i.ytimg.com/vi/3_-sLIc_O2E/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=3_-sLIc_O2E"
-        },
-        {
-          "id": "O5sUBI9-8DE",
-          "title": "Which Would You Rather Want?",
-          "publishedAt": "2026-12-24T16:24:28Z",
-          "views": 9106,
-          "likes": 239,
-          "comments": 5,
-          "thumbnail": "https://i.ytimg.com/vi/O5sUBI9-8DE/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=O5sUBI9-8DE"
-        },
-        {
-          "id": "UqdcyNo5YKg",
-          "title": "If I could tell my 22-year-old self one thing about sales: Stop trying to convince people who can’t",
-          "publishedAt": "2026-12-24T08:24:24Z",
-          "views": 9722,
-          "likes": 363,
-          "comments": 6,
-          "thumbnail": "https://i.ytimg.com/vi/UqdcyNo5YKg/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=UqdcyNo5YKg"
-        },
-        {
-          "id": "GQoH7GojINk",
-          "title": "Unbeatable get shit done combo:",
-          "publishedAt": "2026-12-24T00:24:35Z",
-          "views": 11888,
-          "likes": 454,
-          "comments": 6,
-          "thumbnail": "https://i.ytimg.com/vi/GQoH7GojINk/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=GQoH7GojINk"
-        },
-        {
-          "id": "7_YlLG3OzmI",
-          "title": "The more you say in a sale the less you sell.",
-          "publishedAt": "2026-12-23T16:24:27Z",
-          "views": 17087,
-          "likes": 513,
-          "comments": 9,
-          "thumbnail": "https://i.ytimg.com/vi/7_YlLG3OzmI/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=7_YlLG3OzmI"
-        },
-        {
-          "id": "KpnxK4HtTX8",
-          "title": "Marketing makes promises.",
-          "publishedAt": "2026-12-23T08:24:29Z",
-          "views": 7568,
-          "likes": 266,
-          "comments": 3,
-          "thumbnail": "https://i.ytimg.com/vi/KpnxK4HtTX8/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=KpnxK4HtTX8"
-        },
-        {
-          "id": "WGBxiocevNQ",
-          "title": "I call it the C.L.O.S.E.R Framework.",
-          "publishedAt": "2026-12-23T00:24:34Z",
-          "views": 8381,
-          "likes": 280,
-          "comments": 3,
-          "thumbnail": "https://i.ytimg.com/vi/WGBxiocevNQ/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=WGBxiocevNQ"
-        },
-        {
-          "id": "uJxsJd-TjkY",
-          "title": "\"What Should I Sell?\"",
-          "publishedAt": "2026-12-22T16:24:21Z",
-          "views": 8038,
-          "likes": 358,
-          "comments": 5,
-          "thumbnail": "https://i.ytimg.com/vi/uJxsJd-TjkY/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=uJxsJd-TjkY"
-        },
-        {
-          "id": "3We0vgIhvbE",
-          "title": "Solve rich people’s problems. They pay better.",
-          "publishedAt": "2026-12-22T08:24:42Z",
-          "views": 10471,
-          "likes": 382,
-          "comments": 6,
-          "thumbnail": "https://i.ytimg.com/vi/3We0vgIhvbE/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=3We0vgIhvbE"
-        },
-        {
-          "id": "lVcVP2a8ckE",
-          "title": "The terror I had was that I would win.",
-          "publishedAt": "2026-12-22T00:24:27Z",
-          "views": 20982,
-          "likes": 858,
-          "comments": 12,
-          "thumbnail": "https://i.ytimg.com/vi/lVcVP2a8ckE/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=lVcVP2a8ckE"
-        }
-      ]
+      "latestVideos": [],
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "category": "creatorBusiness",
       "handle": "aliabdaal",
       "name": "Ali Abdaal",
-      "subs": 6720000,
-      "views": 579121397,
-      "videos": 1536,
-      "latestVideos": [
-        {
-          "id": "lrIzNyLQ8Ts",
-          "title": "Don't miss out on any potential leads #ad",
-          "publishedAt": "2026-12-24T10:30:01Z",
-          "views": 3250,
-          "likes": 116,
-          "comments": 3,
-          "thumbnail": "https://i.ytimg.com/vi/lrIzNyLQ8Ts/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=lrIzNyLQ8Ts"
-        },
-        {
-          "id": "6WdROYyRtfY",
-          "title": "How to start 2027 the right way",
-          "publishedAt": "2026-12-24T10:00:24Z",
-          "views": 4790,
-          "likes": 278,
-          "comments": 10,
-          "thumbnail": "https://i.ytimg.com/vi/6WdROYyRtfY/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=6WdROYyRtfY"
-        },
-        {
-          "id": "PRrudvsSxH4",
-          "title": "How I do my annual review every year",
-          "publishedAt": "2026-12-23T10:00:04Z",
-          "views": 12714,
-          "likes": 1000,
-          "comments": 15,
-          "thumbnail": "https://i.ytimg.com/vi/PRrudvsSxH4/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=PRrudvsSxH4"
-        },
-        {
-          "id": "gyhtTOu0_ls",
-          "title": "If you're watching this before 1st January, this is your sign",
-          "publishedAt": "2026-12-22T19:20:08Z",
-          "views": 8318,
-          "likes": 341,
-          "comments": 11,
-          "thumbnail": "https://i.ytimg.com/vi/gyhtTOu0_ls/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=gyhtTOu0_ls"
-        },
-        {
-          "id": "2ssukFhcQ68",
-          "title": "10 Habits to Make 2027 Your Best Year Yet",
-          "publishedAt": "2026-12-21T14:07:14Z",
-          "views": 249001,
-          "likes": 3285,
-          "comments": 94,
-          "thumbnail": "https://i.ytimg.com/vi/2ssukFhcQ68/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=2ssukFhcQ68"
-        },
-        {
-          "id": "ud0LX2t3Wug",
-          "title": "Link in description for 30 days free :)",
-          "publishedAt": "2026-12-21T13:00:35Z",
-          "views": 8101,
-          "likes": 209,
-          "comments": 4,
-          "thumbnail": "https://i.ytimg.com/vi/ud0LX2t3Wug/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=ud0LX2t3Wug"
-        },
-        {
-          "id": "Hba37_LHR4E",
-          "title": "Everything feels like work after a while",
-          "publishedAt": "2026-12-21T10:00:29Z",
-          "views": 14766,
-          "likes": 908,
-          "comments": 12,
-          "thumbnail": "https://i.ytimg.com/vi/Hba37_LHR4E/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Hba37_LHR4E"
-        },
-        {
-          "id": "-zPFGWNObSw",
-          "title": "The most powerful time management technique I know",
-          "publishedAt": "2026-12-20T10:00:04Z",
-          "views": 16467,
-          "likes": 813,
-          "comments": 10,
-          "thumbnail": "https://i.ytimg.com/vi/-zPFGWNObSw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=-zPFGWNObSw"
-        },
-        {
-          "id": "82PQOgyYASk",
-          "title": "Why you should make a vision board this week",
-          "publishedAt": "2026-12-19T10:00:00Z",
-          "views": 21268,
-          "likes": 1588,
-          "comments": 17,
-          "thumbnail": "https://i.ytimg.com/vi/82PQOgyYASk/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=82PQOgyYASk"
-        },
-        {
-          "id": "3i8Q4LBHkAg",
-          "title": "The biggest goal-setting mistake",
-          "publishedAt": "2026-12-18T10:00:08Z",
-          "views": 8834,
-          "likes": 423,
-          "comments": 11,
-          "thumbnail": "https://i.ytimg.com/vi/3i8Q4LBHkAg/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=3i8Q4LBHkAg"
-        }
-      ]
+      "latestVideos": [],
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "category": "creatorBusiness",
       "handle": "thomasfrank",
       "name": "Thomas Frank",
-      "subs": 3000000,
-      "views": 187551056,
-      "videos": 281,
-      "latestVideos": [
-        {
-          "id": "vhqq4U3mnNQ",
-          "title": "I never dread this workout",
-          "publishedAt": "2024-06-30T23:40:52Z",
-          "views": 28781,
-          "likes": 862,
-          "comments": 27,
-          "thumbnail": "https://i.ytimg.com/vi/vhqq4U3mnNQ/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=vhqq4U3mnNQ"
-        },
-        {
-          "id": "A5oYUQ-pmQQ",
-          "title": "The ultimate guide to YouTube sponsorships and brand deals",
-          "publishedAt": "2024-03-22T15:39:14Z",
-          "views": 44978,
-          "likes": 1056,
-          "comments": 113,
-          "thumbnail": "https://i.ytimg.com/vi/A5oYUQ-pmQQ/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=A5oYUQ-pmQQ"
-        },
-        {
-          "id": "uED1nKnLBYo",
-          "title": "Why are you scrolling your phone in bed AGAIN?",
-          "publishedAt": "2024-03-20T14:19:21Z",
-          "views": 78170,
-          "likes": 4675,
-          "comments": 243,
-          "thumbnail": "https://i.ytimg.com/vi/uED1nKnLBYo/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=uED1nKnLBYo"
-        },
-        {
-          "id": "QUiXERZGLXA",
-          "title": "How to get everything you want this year",
-          "publishedAt": "2024-01-26T15:56:40Z",
-          "views": 165396,
-          "likes": 6031,
-          "comments": 209,
-          "thumbnail": "https://i.ytimg.com/vi/QUiXERZGLXA/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=QUiXERZGLXA"
-        },
-        {
-          "id": "NpUuuT_EzSs",
-          "title": "I learned to code from scratch in 1 year. Here's how.",
-          "publishedAt": "2023-11-24T18:03:38Z",
-          "views": 460772,
-          "likes": 17831,
-          "comments": 422,
-          "thumbnail": "https://i.ytimg.com/vi/NpUuuT_EzSs/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=NpUuuT_EzSs"
-        },
-        {
-          "id": "EGoiYHUvwSQ",
-          "title": "I left my 2 million-subscriber channel. My income doubled.",
-          "publishedAt": "2023-10-20T16:25:05Z",
-          "views": 243618,
-          "likes": 9071,
-          "comments": 652,
-          "thumbnail": "https://i.ytimg.com/vi/EGoiYHUvwSQ/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=EGoiYHUvwSQ"
-        },
-        {
-          "id": "j3Thqrcw_Ag",
-          "title": "How to Break Your Phone Addiction",
-          "publishedAt": "2022-03-01T02:11:03Z",
-          "views": 758821,
-          "likes": 28291,
-          "comments": 1285,
-          "thumbnail": "https://i.ytimg.com/vi/j3Thqrcw_Ag/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=j3Thqrcw_Ag"
-        },
-        {
-          "id": "BQKfAxFgi-E",
-          "title": "The 10 Best Windows Productivity Apps in 2022",
-          "publishedAt": "2022-02-26T19:16:34Z",
-          "views": 835676,
-          "likes": 24925,
-          "comments": 478,
-          "thumbnail": "https://i.ytimg.com/vi/BQKfAxFgi-E/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=BQKfAxFgi-E"
-        },
-        {
-          "id": "I6XFCl2lHbg",
-          "title": "Watch this if you’re having an “off day”",
-          "publishedAt": "2022-02-01T01:40:57Z",
-          "views": 191798,
-          "likes": 12445,
-          "comments": 338,
-          "thumbnail": "https://i.ytimg.com/vi/I6XFCl2lHbg/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=I6XFCl2lHbg"
-        },
-        {
-          "id": "cNUPmmc5b3c",
-          "title": "Why it's so hard to stick to your workout routine",
-          "publishedAt": "2022-01-31T01:14:18Z",
-          "views": 152945,
-          "likes": 6875,
-          "comments": 222,
-          "thumbnail": "https://i.ytimg.com/vi/cNUPmmc5b3c/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=cNUPmmc5b3c"
-        }
-      ]
+      "latestVideos": [],
+      "error": "HTTP Error 403: Forbidden"
     }
   ]
 }
